@@ -77,8 +77,7 @@ def render_last_page_preview(pdf_bytes: bytes, scale: float = 1.5) -> bytes:
     return png_bytes
 
 def get_signed_filename(original_name: str) -> str:
-    name = Path(original_name).stem
-    return f"{name}_signed.pdf"
+    return original_name
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # UI
